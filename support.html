@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ja" data-title-ja="サポート・お問い合わせ — TripDeck" data-title-en="Support &amp; Contact — TripDeck">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート・お問い合わせ — TripDeck</title>
+  <meta name="description" content="TripDeck のサポート。よくある質問、不具合の知らせ方、要望の送り先。">
+  <meta name="theme-color" content="#1fb1f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0e17" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="サポート・お問い合わせ — TripDeck">
+  <meta property="og:image" content="https://tsutchy011.github.io/TripDeck/icons/app-icon-512.png">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./site.js"></script>
+</head>
+<body>
+  <main>
+    <nav class="top" aria-label="TripDeck">
+      <a class="home" href="./index.html"><img src="./icons/app-icon-512.png" width="32" height="32" alt="">TripDeck</a>
+      <button class="lang-toggle" type="button" onclick="toggleLang()" id="langBtn">English</button>
+    </nav>
+
+    <article data-lang="ja">
+      <h1>サポート・お問い合わせ</h1>
+      <p class="lead">TripDeck の使い方、よくある質問、不具合の知らせ方です。対応しているのは、iOS 18 以降の iPhone です。</p>
+
+      <h2>よくある質問</h2>
+
+      <details>
+        <summary>ウィジェットの表示が古い・出ない</summary>
+        <p>TripDeck を一度開くと、ウィジェットが新しい内容に変わります。変わらないときは、ホーム画面のウィジェットをいったん消して、もう一度追加してください。</p>
+      </details>
+
+      <details>
+        <summary>ロック画面や Dynamic Island に予定を出すには？</summary>
+        <p>「いま」の画面の右上にある「ロック画面に表示」を押すと、始まります。「設定」→「通知とロック画面の表示」→「出発前に自動で表示」をオンにすると、出発の時刻が近づいたときに、自動で出ます。</p>
+      </details>
+
+      <details>
+        <summary>Wallet のパスや、チケットのスクリーンショットを取り込むには？</summary>
+        <p>Wallet・写真・乗換案内などのアプリの共有メニューから「TripDeck」を選ぶか、TripDeck の「＋」→「ファイル・画像から取り込む」を選びます。同じ予定がすでにあるときは、QR コードや座席を、その予定のカードに付け足します（付け足した直後は、元に戻せます）。</p>
+      </details>
+
+      <details>
+        <summary>AI アプリに旅程を作ってもらうには？</summary>
+        <p>「＋」→「AI に頼む」で、AI アプリへの指示を作れます。AI が返した内容をコピーして、同じ画面の「貼り付けて取り込む」を押すと、旅程に入ります。</p>
+      </details>
+
+      <details>
+        <summary>鉄道の遅延情報が出ない</summary>
+        <p>遅延情報は、最初に出る確認で「取得する」を選んだあとだけ取得します。「設定」→「経路・地図・遅延情報」→「鉄道の遅延情報」で、取得がオンになっているかを確かめてください。出せるのは、公共交通オープンデータセンターが運行情報を配っている鉄道だけです。</p>
+      </details>
+
+      <details>
+        <summary>旅程を控えておく・別の iPhone に移すには？</summary>
+        <p>「旅程を共有（書き出し）」で、旅程と書類を 1 つのファイル（<code>.tdeck</code>）にできます。別の iPhone の TripDeck でそのファイルを開くと、取り込めます。Face ID で鍵をかけた書類は、ファイルに入りません。ファイルには予約番号や書類が入るので、渡す相手にご注意ください。</p>
+      </details>
+
+      <details>
+        <summary>データを消すには？</summary>
+        <p>旅程や予定は、アプリの中で消せます。アプリを削除すると、アプリが iPhone の中に保存したデータは消えます。くわしくは、<a href="./privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+      </details>
+
+      <h2>お問い合わせ</h2>
+      <p>不具合の知らせ・要望・質問は、GitHub の Issues でお知らせください（GitHub のアカウントが要ります）。再現の手順と、iPhone の機種・iOS の版が書いてあると助かります。</p>
+      <p><strong>Issues は、誰でも読める場所です。</strong>予約番号・氏名・QR コードなどの個人の情報は、文章にも画面の写真にも入れないでください。</p>
+      <a class="cta" href="https://github.com/Tsutchy011/TripDeck/issues" rel="noopener">GitHub の Issues で知らせる</a>
+
+      <div class="notice">
+        <strong>公共交通データについて</strong><br>
+        鉄道の遅延情報には、公共交通オープンデータセンターにより提供されたデータを利用しています。データは、公共交通事業者により提供されたものを元にしていますが、必ずしも正確・完全なものとは限りません。表示内容について、公共交通事業者へ直接お問い合わせにならないでください。お問い合わせは、上の窓口へお願いします。
+      </div>
+    </article>
+
+    <article data-lang="en">
+      <h1>Support &amp; Contact</h1>
+      <p class="lead">How to use TripDeck, frequently asked questions, and how to report a problem. TripDeck runs on iPhone with iOS 18 or later. The app's screens are currently in Japanese, so button and menu names are quoted here as they appear on screen, with a translation in brackets.</p>
+
+      <h2>Frequently asked questions</h2>
+
+      <details>
+        <summary>A widget is out of date or empty</summary>
+        <p>Open TripDeck once and the widget updates. If it does not, remove the widget from the Home Screen and add it again.</p>
+      </details>
+
+      <details>
+        <summary>How do I show a plan on the Lock Screen or in the Dynamic Island?</summary>
+        <p>Tap <span lang="ja">「ロック画面に表示」</span> (Show on Lock Screen) at the top right of the <span lang="ja">「いま」</span> (Now) screen. To have it appear automatically as departure approaches, turn on <span lang="ja">設定 → 通知とロック画面の表示 → 出発前に自動で表示</span> (Settings → Notifications and Lock Screen → Show automatically before departure).</p>
+      </details>
+
+      <details>
+        <summary>How do I import a Wallet pass or a screenshot of a ticket?</summary>
+        <p>Choose TripDeck from the share menu in Wallet, Photos or a transit app, or tap + and then <span lang="ja">「ファイル・画像から取り込む」</span> (Import from files or images) in TripDeck. If the same plan already exists, the QR code and seat are added to its card (you can undo this right after).</p>
+      </details>
+
+      <details>
+        <summary>How do I have an AI app build my itinerary?</summary>
+        <p>Tap + and then <span lang="ja">「AI に頼む」</span> (Ask AI) to prepare instructions for an AI app. Copy what the AI returns and tap <span lang="ja">「貼り付けて取り込む」</span> (Paste and import) on the same screen.</p>
+      </details>
+
+      <details>
+        <summary>Rail delay information does not appear</summary>
+        <p>Delay information is fetched only after you choose <span lang="ja">「取得する」</span> (Get) on the first confirmation. Check that it is on in <span lang="ja">設定 → 経路・地図・遅延情報 → 鉄道の遅延情報</span> (Settings → Route, map and delays → Rail delay information). It is available only for railways whose service information is published by the Public Transportation Open Data Center.</p>
+      </details>
+
+      <details>
+        <summary>How do I keep a copy of a trip or move it to another iPhone?</summary>
+        <p>Use <span lang="ja">「旅程を共有（書き出し）」</span> (Share trip / export) to save a trip and its documents as one file (<code>.tdeck</code>), then open that file in TripDeck on the other iPhone. Documents locked with Face ID are left out. The file can contain booking references and documents, so take care who you give it to.</p>
+      </details>
+
+      <details>
+        <summary>How do I delete my data?</summary>
+        <p>You can delete trips and plans in the app. Deleting the app removes the data it stored on your iPhone. See the <a href="./privacy.html">Privacy Policy</a> for details.</p>
+      </details>
+
+      <h2>Contact</h2>
+      <p>Please report problems, requests and questions on GitHub Issues (a GitHub account is needed). Steps to reproduce the problem, your iPhone model and iOS version are helpful.</p>
+      <p><strong>Issues are public.</strong> Please keep personal information such as booking references, names and QR codes out of both the text and any screenshots.</p>
+      <a class="cta" href="https://github.com/Tsutchy011/TripDeck/issues" rel="noopener">Open GitHub Issues</a>
+
+      <div class="notice">
+        <strong>About public transportation data</strong><br>
+        Rail delay information uses data provided by the Public Transportation Open Data Center. It is based on data from public transportation operators, but its accuracy and completeness are not guaranteed. Please do not contact the operators directly about what the app shows; use the contact above instead.
+      </div>
+    </article>
+
+    <footer>&copy; 2026 TripDeck</footer>
+  </main>
+</body>
+</html>

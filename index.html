@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja" data-title-ja="TripDeck — 旅の「いま」に必要な 1 枚を、いちばん前に" data-title-en="TripDeck — the one card you need right now">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TripDeck — 旅の「いま」に必要な 1 枚を、いちばん前に</title>
+  <meta name="description" content="TripDeck は、出張や旅行の予定・チケット・やることを 1 か所にまとめ、その時に必要な 1 枚をいちばん前に出す iPhone アプリです。">
+  <meta name="theme-color" content="#1fb1f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0e17" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TripDeck">
+  <meta property="og:description" content="旅の「いま」に必要な 1 枚を、いちばん前に。出張と旅行のための iPhone アプリ。">
+  <meta property="og:image" content="https://tsutchy011.github.io/TripDeck/icons/app-icon-512.png">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./site.js"></script>
+</head>
+<body>
+  <main>
+    <div class="top">
+      <span></span>
+      <button class="lang-toggle" type="button" onclick="toggleLang()" id="langBtn">English</button>
+    </div>
+
+    <header class="hero">
+      <picture>
+        <source srcset="./icons/app-icon-dark-512.png" media="(prefers-color-scheme: dark)">
+        <img src="./icons/app-icon-512.png" width="88" height="88" alt="TripDeck のアイコン">
+      </picture>
+      <div>
+        <h1>TripDeck</h1>
+        <p data-lang="ja">旅の「いま」に必要な 1 枚を、いちばん前に。</p>
+        <p data-lang="en">The one card you need right now, always on top.</p>
+      </div>
+    </header>
+
+    <section class="card" data-lang="ja">
+      <h2>TripDeck について</h2>
+      <p>TripDeck は、出張や旅行の予定をまとめる iPhone アプリです。飛行機・新幹線・電車・ホテル・現地の予定・QR のチケット・やることを 1 か所に集めて、その時に必要な 1 枚を、自動でいちばん前に出します。</p>
+      <p>アカウントの登録は要りません。旅程のデータは、お使いの iPhone の中に保存します。</p>
+    </section>
+    <section class="card" data-lang="en">
+      <h2>About TripDeck</h2>
+      <p>TripDeck is an iPhone app that keeps a business trip or holiday in one place: flights, trains, hotels, local plans, QR tickets and to-dos. It brings the one card you need at that moment to the front automatically.</p>
+      <p>No account is needed. Your trip data is stored on your iPhone.</p>
+    </section>
+
+    <section class="card" data-lang="ja">
+      <h2>できること</h2>
+      <ul>
+        <li><strong>いま</strong>：次に乗る便や泊まるホテルなど、その時に必要な 1 枚を出します。電波のない場所でも使えます。</li>
+        <li><strong>チケット</strong>：QR コードや予約番号をカードにまとめて、改札やカウンターですぐに出せます。</li>
+        <li><strong>ウィジェットとロック画面</strong>：アプリを開かなくても、次の予定を確かめられます。</li>
+        <li><strong>取り込み</strong>：予約のメール、スクリーンショット、Wallet のパス、AI アプリが作った旅程を取り込めます。</li>
+        <li><strong>鉄道の遅延情報</strong>（使うかどうかを選べます）：旅程にある鉄道の運行情報を確かめられます。</li>
+      </ul>
+    </section>
+    <section class="card" data-lang="en">
+      <h2>What it does</h2>
+      <ul>
+        <li><strong>Now</strong>: shows the one card you need at that moment, such as your next train or tonight's hotel. It works without a signal.</li>
+        <li><strong>Tickets</strong>: keeps QR codes and booking references on the card, ready for the gate or the counter.</li>
+        <li><strong>Widgets and Lock Screen</strong>: check your next plan without opening the app.</li>
+        <li><strong>Import</strong>: bring in booking emails, screenshots, Wallet passes, and itineraries made by an AI app.</li>
+        <li><strong>Rail delay information</strong> (optional): check service status for the railways in your trip.</li>
+      </ul>
+    </section>
+
+    <nav class="links" aria-label="ページ / Pages">
+      <a class="link-card" href="./privacy.html">
+        <div class="link-title">
+          <span data-lang="ja">プライバシーポリシー</span>
+          <span data-lang="en">Privacy Policy</span>
+        </div>
+        <div class="link-desc">
+          <span data-lang="ja">iPhone の中に保存するもの、外へ出るもの、許可の使い道</span>
+          <span data-lang="en">What stays on your iPhone, what leaves it, and how permissions are used</span>
+        </div>
+      </a>
+      <a class="link-card" href="./support.html">
+        <div class="link-title">
+          <span data-lang="ja">サポート・お問い合わせ</span>
+          <span data-lang="en">Support &amp; Contact</span>
+        </div>
+        <div class="link-desc">
+          <span data-lang="ja">よくある質問、不具合の知らせ方、要望</span>
+          <span data-lang="en">Frequently asked questions, bug reports and requests</span>
+        </div>
+      </a>
+    </nav>
+
+    <footer>&copy; 2026 TripDeck</footer>
+  </main>
+</body>
+</html>

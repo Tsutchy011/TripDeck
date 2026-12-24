@@ -1,0 +1,104 @@
+/* TripDeck のサポート用ページ（トップ・プライバシーポリシー・サポート）の共通の見た目。
+   色は、アプリのアイコン（ターコイズ → ブルー）に合わせる。ダークモードに対応。 */
+:root {
+  color-scheme: light dark;
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --text: #10182a;
+  --muted: #556178;
+  --accent: #1d5fd6;
+  --accent-soft: rgba(31, 177, 242, 0.12);
+  --border: rgba(16, 24, 42, 0.1);
+  --warn-bg: #fff7e6;
+  --warn-border: #f3c26b;
+  --warn-text: #6b4a05;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0e17;
+    --surface: #141a28;
+    --text: #f2f5fb;
+    --muted: #9ba6bb;
+    --accent: #6cb6ff;
+    --accent-soft: rgba(31, 177, 242, 0.16);
+    --border: rgba(255, 255, 255, 0.12);
+    --warn-bg: #2a2210;
+    --warn-border: #7a5c1c;
+    --warn-text: #f1d596;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 72px; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+
+/* 上のバー（戻る・言語の切替） */
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+.top a.home { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 700; font-size: 16px; }
+.top a.home img { width: 32px; height: 32px; border-radius: 22.37%; display: block; }
+.lang-toggle {
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  border-radius: 999px; padding: 8px 14px; min-height: 40px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+}
+
+/* トップの見出し */
+.hero { display: flex; align-items: center; gap: 18px; margin: 8px 0 28px; }
+.hero img { width: 88px; height: 88px; border-radius: 22.37%; box-shadow: 0 10px 28px rgba(29, 95, 214, 0.25); display: block; flex: none; }
+.hero h1 { margin: 0; font-size: 30px; letter-spacing: -0.02em; line-height: 1.25; }
+.hero p { margin: 6px 0 0; color: var(--muted); font-size: 15px; line-height: 1.6; }
+/* 日本語の見出しを、言葉の途中で折り返さない（対応しているブラウザだけ） */
+:lang(ja) h1, :lang(ja) h2, :lang(ja) summary, :lang(ja) .hero p, :lang(ja) .link-title { word-break: auto-phrase; text-wrap: pretty; }
+
+.card, article {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 24px 22px; margin-bottom: 16px;
+}
+h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.01em; line-height: 1.35; }
+h2 { margin: 28px 0 8px; font-size: 17px; line-height: 1.5; }
+.card h2:first-child, article h2:first-of-type.first { margin-top: 0; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 1.3em; }
+li { margin-bottom: 8px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; background: var(--accent-soft); padding: 1px 5px; border-radius: 5px; }
+.lead, .updated { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+.note { background: var(--accent-soft); border-radius: 14px; padding: 14px 16px; margin: 0 0 8px; }
+.notice { background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn-text); border-radius: 14px; padding: 14px 16px; margin-top: 24px; font-size: 14px; }
+
+/* リンクのカード */
+.links { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-top: 4px; }
+a.link-card {
+  display: block; text-decoration: none; color: var(--text); background: var(--surface);
+  border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; transition: border-color 0.15s ease, transform 0.15s ease;
+}
+a.link-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+.link-title { font-weight: 700; font-size: 16px; color: var(--accent); margin-bottom: 4px; }
+.link-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+/* よくある質問 */
+details { border-top: 1px solid var(--border); padding: 4px 0; }
+details:last-of-type { border-bottom: 1px solid var(--border); }
+summary { cursor: pointer; font-weight: 600; padding: 12px 0 12px 1.3em; text-indent: -1.3em; }
+details p { color: var(--muted); font-size: 15px; margin: 0 0 14px 1.3em; }
+a.cta {
+  display: inline-block; margin-top: 4px; background: var(--accent); color: #fff; text-decoration: none;
+  font-weight: 700; font-size: 15px; padding: 12px 20px; border-radius: 12px;
+}
+@media (prefers-color-scheme: dark) { a.cta { color: #06101f; } }
+
+footer { margin-top: 36px; font-size: 12px; color: var(--muted); text-align: center; }
+footer a { color: var(--muted); }
+
+/* 言語の切替：既定は日本語。html に .en が付いたら英語だけを出す */
+[data-lang="en"] { display: none; }
+html.en [data-lang="ja"] { display: none; }
+html.en [data-lang="en"] { display: revert; }
+@media (prefers-reduced-motion: reduce) { a.link-card { transition: none; } }
+@media (max-width: 420px) { .hero img { width: 72px; height: 72px; } .hero h1 { font-size: 26px; } }
