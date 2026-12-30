@@ -46,17 +46,15 @@
         <li>現在地（位置情報）の許可は、求めません。</li>
       </ul>
 
-      <h2>3. iPhone の外へ出るもの（次の 4 つだけ）</h2>
+      <h2>3. iPhone の外へ出るもの（次の 3 つだけ）</h2>
       <ul>
-        <li><strong>鉄道の遅延情報（使うかどうかを選べます）</strong><br>
-          確認の画面で「取得する」を選んだあとだけ、旅程にある<strong>鉄道の事業者名（事業者を表す記号）だけ</strong>を、TripDeck の中継サーバーへ送り、運行情報を受け取ります。予定の名前・駅名・時刻・予約番号は、送りません。中継サーバーは Cloudflare のサービスの上で動いていて、通信のときに IP アドレスが届きますが、開発者は記録を残さない設定にしています。「設定」→「経路・地図・遅延情報」→「鉄道の遅延情報」で、いつでもオフにできます。</li>
         <li><strong>地図の検索と経路</strong><br>
           地図を出すときと、経路を開くときに、予定の場所の名前と住所を Apple へ送って、場所と経路を調べます。Google マップを選んでいるときは、Google へも送ります（Google Maps Platform の Maps Embed API を使っています。Cookie や履歴は、iPhone に残さない設定にしています）。共有された Google マップの短いリンクを取り込むときは、場所を調べるために Google へ問い合わせます。<br>
           それぞれ、<a href="https://www.apple.com/jp/legal/privacy/" rel="noopener">Apple のプライバシーポリシー</a>、<a href="https://www.google.com/intl/ja/help/terms_maps/" rel="noopener">Google マップ／Google Earth 追加利用規約</a>と <a href="https://policies.google.com/privacy?hl=ja" rel="noopener">Google プライバシーポリシー</a>が適用されます。</li>
         <li><strong>AI アプリへ送る指示</strong><br>
           「AI に頼む」で、自分で送ったときだけです。渡すのは、予定の名前・日時・場所などの説明です。QR コードの中身・予約番号・原本のファイルは、iPhone に預かったままで、渡しません（自分で貼り付けたメールの文面と、「原本も渡す」で選んだファイルは、そのまま渡ります）。送った先では、その AI アプリの提供元の決まりが適用されます。</li>
         <li><strong>自分で開くリンクと、書き出すもの</strong><br>
-          予約のページや運行情報などのリンクを開いたとき、カレンダーへの書き出し、領収書の ZIP、旅程ファイル（<code>.tdeck</code>）の書き出しです。書き出したファイルには、予約番号や書類が入ることがあります。渡す相手にご注意ください。Face ID で鍵をかけた書類は、旅程ファイルに入れません。</li>
+          予約のページ・Yahoo!乗換案内・フライトの状況などのリンクを開いたとき、カレンダーへの書き出し、領収書の ZIP、旅程ファイル（<code>.tdeck</code>）の書き出しです。Yahoo!乗換案内を開くと、駅や場所の名前と日時が渡ります。書き出したファイルには、予約番号や書類が入ることがあります。渡す相手にご注意ください。Face ID で鍵をかけた書類は、旅程ファイルに入れません。</li>
       </ul>
 
       <h2>4. iPhone の許可の使い道</h2>
@@ -73,21 +71,17 @@
       <h2>6. データの消し方と、同意の取り消し方</h2>
       <ul>
         <li>旅程・予定・書類は、アプリの中でいつでも消せます。アプリを削除すると、アプリが iPhone の中に保存したデータは消えます。</li>
-        <li>鉄道の遅延情報の取得は、「設定」→「経路・地図・遅延情報」→「鉄道の遅延情報」で、いつでもオフにできます。</li>
         <li>カレンダー・写真・通知・Face ID の許可は、iPhone の「設定」→「TripDeck」で変えられます。</li>
         <li>開発者は、利用者の旅程や個人の情報を持っていません。そのため、開発者の側で消すデータはありません。</li>
       </ul>
 
-      <h2>7. 公共交通データの出典</h2>
-      <p>鉄道の遅延情報には、公共交通オープンデータセンターにより提供されたデータを利用しています。データは、公共交通事業者により提供されたものを元にしていますが、必ずしも正確・完全なものとは限りません。表示内容について、公共交通事業者へ直接お問い合わせにならないでください。お問い合わせは、<a href="./support.html">サポートのページ</a>へお願いします。</p>
-
-      <h2>8. このページについて</h2>
+      <h2>7. このページについて</h2>
       <p>このページは、GitHub Pages で公開しています。ページを開くと、GitHub がアクセスの記録（IP アドレスなど）を取ることがあります（<a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub のプライバシーに関する声明</a>）。このページ自身は、Cookie もアクセス解析も使いません。表示する言語の選択（日本語・英語）だけを、お使いのブラウザに覚えます。</p>
 
-      <h2>9. このポリシーの変更</h2>
+      <h2>8. このポリシーの変更</h2>
       <p>内容を変えるときは、このページを書き換え、上の「最終更新日」を改めます。</p>
 
-      <h2>10. お問い合わせ</h2>
+      <h2>9. お問い合わせ</h2>
       <p>このポリシーやデータの扱いについての質問は、<a href="./support.html">サポートのページ</a>からお知らせください。</p>
     </article>
 
@@ -115,17 +109,15 @@
         <li>The app does not ask for your location.</li>
       </ul>
 
-      <h2>3. What leaves your iPhone (only these four)</h2>
+      <h2>3. What leaves your iPhone (only these three)</h2>
       <ul>
-        <li><strong>Rail delay information (optional)</strong><br>
-          Only after you choose <span lang="ja">「取得する」</span> (Get) on the confirmation screen, the app sends <strong>only the identifiers of the railway operators</strong> in your trip to the TripDeck relay server and receives service information. Plan names, station names, times and booking references are not sent. The relay runs on Cloudflare; your IP address reaches it as part of the connection, but the developer has logging turned off. You can turn this off at any time in <span lang="ja">設定 → 経路・地図・遅延情報 → 鉄道の遅延情報</span> (Settings → Route, map and delays → Rail delay information).</li>
         <li><strong>Map search and routes</strong><br>
           When a map is shown or you open a route, the names and addresses of the places in your plans are sent to Apple to find places and routes. When you choose Google Maps, they are also sent to Google (through the Maps Embed API of Google Maps Platform; cookies and history are not kept on your iPhone). When you import a shared short Google Maps link, the app asks Google where it points.<br>
           <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>, the <a href="https://www.google.com/intl/en/help/terms_maps/" rel="noopener">Google Maps/Google Earth Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy?hl=en" rel="noopener">Google Privacy Policy</a> apply respectively.</li>
         <li><strong>Instructions you send to an AI app</strong><br>
           Only when you send them yourself from <span lang="ja">「AI に頼む」</span> (Ask AI). What is passed is a description of your plans: names, dates, times and places. The contents of QR codes, booking references and original files stay on your iPhone and are not passed (email text you paste yourself, and files you choose with <span lang="ja">「原本も渡す」</span> (Send originals too), are passed as they are). After that, the terms of the AI app's provider apply.</li>
         <li><strong>Links you open and files you export</strong><br>
-          Opening a booking page or a service-status link, exporting to Calendar, a ZIP of receipts, or a trip file (<code>.tdeck</code>). Exported files can contain booking references and documents, so take care who you give them to. Documents locked with Face ID are left out of trip files.</li>
+          Opening a booking page, Yahoo! Transit or a flight status link, exporting to Calendar, a ZIP of receipts, or a trip file (<code>.tdeck</code>). Opening Yahoo! Transit passes the names of the stations or places and the date and time. Exported files can contain booking references and documents, so take care who you give them to. Documents locked with Face ID are left out of trip files.</li>
       </ul>
 
       <h2>4. How permissions are used</h2>
@@ -142,21 +134,17 @@
       <h2>6. Deleting data and withdrawing consent</h2>
       <ul>
         <li>You can delete trips, plans and documents in the app at any time. Deleting the app removes the data it stored on your iPhone.</li>
-        <li>You can turn off rail delay information at any time in <span lang="ja">設定 → 経路・地図・遅延情報 → 鉄道の遅延情報</span>.</li>
         <li>Calendar, Photos, Notifications and Face ID permissions can be changed in the iPhone's Settings → TripDeck.</li>
         <li>The developer holds none of your trips or personal information, so there is nothing for the developer to delete.</li>
       </ul>
 
-      <h2>7. Public transportation data</h2>
-      <p>Rail delay information uses data provided by the Public Transportation Open Data Center. It is based on data from public transportation operators, but its accuracy and completeness are not guaranteed. Please do not contact the operators directly about what the app shows; use the <a href="./support.html">support page</a> instead.</p>
-
-      <h2>8. About this website</h2>
+      <h2>7. About this website</h2>
       <p>This page is hosted on GitHub Pages. When you open it, GitHub may record access information such as your IP address (see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub General Privacy Statement</a>). The page itself uses no cookies and no analytics. It only remembers your language choice (Japanese or English) in your browser.</p>
 
-      <h2>9. Changes to this policy</h2>
+      <h2>8. Changes to this policy</h2>
       <p>When the policy changes, this page is updated and the date at the top is revised.</p>
 
-      <h2>10. Contact</h2>
+      <h2>9. Contact</h2>
       <p>For questions about this policy or how data is handled, please use the <a href="./support.html">support page</a>.</p>
     </article>
 
